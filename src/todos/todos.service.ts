@@ -9,6 +9,7 @@ export interface Todo {
 @Injectable()
 export class TodosService {
     private todos: Todo[] = [
+
         { id: 1, title: 'Belajar NestJS', status: 'pending' },
         { id: 2, title: 'Todo 2', status: 'done' },
     ];

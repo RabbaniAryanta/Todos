@@ -19,7 +19,7 @@ export class TodosController {
     createTodo(@Body('title') title: string, @Body('status') status: 'pending' | 'done'){
         return this.todosService.create(title, status);    }
 
-    @Put('id')
+    @Put(':id')
     updateTodo(
         @Param('id', ParseIntPipe) id: number,
         @Body('title') title: string,
